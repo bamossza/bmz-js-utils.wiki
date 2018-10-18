@@ -19,7 +19,7 @@ Functions can use.
 
  **trim(str: string)** => string
 
- **strPadRight(str: string, maxLength: number, fillString: string) => string
+ **strPadRight(str: string, maxLength: number, fillString: string)** => string
 
  **PI()** => 3.141592653589793
 

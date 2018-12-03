@@ -39,4 +39,8 @@ Functions can use.
 
  **`exportExcelFile(blobContent: string, fileName?: string, ext?: string)`** => save to excel file.
 
+ **`array_has_dupes(array: Array<string | number>)`** => get value duplicate in array e.g. `[1,2,3,1,2]` => `[1,2]`
+
+ **`array_has_dupes_count(array: Array<string | number>)`** => count value duplicate e.g. `[1,2,3,1,2]` => `2`
+
 ***
